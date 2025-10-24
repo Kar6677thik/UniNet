@@ -46,3 +46,7 @@ backend/*.trace.db
 # Local tooling
 *.local
 *.cache
+
+# images i created
+*.png
+*.mmd
